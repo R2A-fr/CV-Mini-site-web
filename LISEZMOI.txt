@@ -1,0 +1,4 @@
+Polices hébergées sur le site (fichiers .woff2, sous-ensemble latin) :
+- Archivo – SIL Open Font License 1.1 – https://fonts.google.com/specimen/Archivo
+- Geist et Geist Mono (Vercel) – SIL Open Font License 1.1 – https://fonts.google.com/specimen/Geist
+- Font Awesome Free 6.5.1 – voir FontAwesome-LICENSE.txt (icônes CC BY 4.0, polices SIL OFL 1.1, code MIT)

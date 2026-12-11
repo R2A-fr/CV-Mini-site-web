@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <!-- Sécurité : politique de sécurité du contenu (CSP). Seules les ressources du site
+       sont autorisées ; aucun script ; le formulaire ne peut envoyer que vers mailto:. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; form-action mailto:; base-uri 'none'; upgrade-insecure-requests">
+  <!-- Aucune adresse de page transmise aux sites externes -->
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#070e1a">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contacter Rayan Emerentienne (stage, alternance) et découvrir sa veille technologique en cybersécurité.">
+  <meta name="author" content="Rayan Emerentienne">
+  <title>Contact &amp; veille technologique | Rayan Emerentienne</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- Icônes Font Awesome hébergées sur le site (plus de CDN tiers : RGPD + CSP stricte) -->
+  <link rel="stylesheet" href="fontawesome.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="haut">
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="container topbar">
+      <a class="brand" href="index.html">
+        <span class="brand__logo" aria-hidden="true">RE</span>
+        <span class="brand__name">Rayan Emerentienne</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="main-nav__list">
+          <li><a class="main-nav__link" href="index.html"><i class="fa-solid fa-id-card" aria-hidden="true"></i><span>Mon CV</span></a></li>
+          <li><a class="main-nav__link" href="projet.html"><i class="fa-solid fa-network-wired" aria-hidden="true"></i><span>Option &amp; projet</span></a></li>
+          <li><a class="main-nav__link is-active" href="contact.html" aria-current="page"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>Contact &amp; veille</span></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container page-banner">
+      <p class="kicker"><i class="fa-solid fa-satellite-dish" aria-hidden="true"></i> Restons en contact</p>
+      <h1 class="page-banner__title">Contact &amp; veille technologique</h1>
+      <p class="page-banner__text">Une proposition de stage ou une question ? Écrivez-moi. Plus bas, découvrez comment je suis l'actualité de la cybersécurité.</p>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <div class="container contact-layout">
+
+      <!-- ===================== FORMULAIRE DE CONTACT ===================== -->
+      <section class="section" id="formulaire" aria-labelledby="titre-formulaire">
+        <h2 class="section__title" id="titre-formulaire"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Me contacter</h2>
+        <p class="form__intro">Les champs marqués d'un <span class="required">*</span> sont obligatoires.</p>
+
+        <!-- Formulaire côté interface : validation HTML5 (required, type="email",
+             longueurs min/max). Sans serveur, l'envoi ouvre la messagerie de
+             l'utilisateur (mailto) : aucune donnée ne transite par le site.
+             La CSP (form-action mailto:) interdit tout envoi vers une autre adresse. -->
+        <form class="form" action="mailto:rayanemerentienne251105@gmail.com" method="post" enctype="text/plain">
+          <div class="form__row">
+            <label for="nom">Nom <span class="required" aria-hidden="true">*</span></label>
+            <input type="text" id="nom" name="nom" autocomplete="name" placeholder="Ex. : Marie Dupont" required minlength="2" maxlength="80">
+          </div>
+
+          <div class="form__row">
+            <label for="email">Adresse e-mail <span class="required" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="exemple@entreprise.fr" required maxlength="254" spellcheck="false">
+          </div>
+
+          <div class="form__row">
+            <label for="objet">Objet de la demande <span class="required" aria-hidden="true">*</span></label>
+            <select id="objet" name="objet" required>
+              <option value="">— Choisissez un objet —</option>
+              <option value="stage">Proposition de stage</option>
+              <option value="alternance">Alternance</option>
+              <option value="contact">Prise de contact</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+
+          <div class="form__row">
+            <label for="message">Message <span class="required" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="6" placeholder="Votre message…" required minlength="10" maxlength="2000"></textarea>
+          </div>
+
+          <!-- Consentement RGPD obligatoire -->
+          <div class="form__check">
+            <input type="checkbox" id="rgpd" name="rgpd" value="accepte" required>
+            <label for="rgpd">J'accepte que mes données soient utilisées uniquement pour me recontacter dans le cadre professionnel. <span class="required" aria-hidden="true">*</span></label>
+          </div>
+
+          <!-- Transparence RGPD : où vont les données saisies -->
+          <p class="form__privacy"><i class="fa-solid fa-lock" aria-hidden="true"></i><span>Ce site ne stocke aucune donnée et n'utilise ni cookie ni traceur. Le bouton « Envoyer » prépare simplement un e-mail dans votre propre messagerie : rien n'est transmis tant que vous ne l'envoyez pas vous-même.</span></p>
+
+          <div class="form__actions">
+            <button type="submit" class="btn btn--primary"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Envoyer</button>
+            <button type="reset" class="btn btn--light"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Réinitialiser</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- ===================== COORDONNÉES DIRECTES ===================== -->
+      <aside class="contact-card" aria-labelledby="titre-coordonnees">
+        <h2 class="contact-card__title" id="titre-coordonnees"><i class="fa-solid fa-address-card" aria-hidden="true"></i> Coordonnées directes</h2>
+        <ul class="contact-list contact-list--stack">
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="CV-Rayan-Emerentienne.pdf">Téléphone : dans mon CV</a></li>
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:rayanemerentienne251105@gmail.com">rayanemerentienne251105@gmail.com</a></li>
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Paris 13<sup>e</sup> (75013)</span></li>
+          <li><i class="fa-brands fa-github" aria-hidden="true"></i><a href="https://github.com/R2A-fr" target="_blank" rel="noopener noreferrer">github.com/R2A-fr</a></li>
+          <li><i class="fa-brands fa-linkedin" aria-hidden="true"></i><a href="https://www.linkedin.com/in/rayan-emerentienne-31001b371" target="_blank" rel="noopener noreferrer">Mon profil LinkedIn</a></li>
+        </ul>
+        <p class="contact-card__dispo"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Disponible pour un stage en systèmes, réseaux et cybersécurité.</p>
+      </aside>
+    </div>
+
+    <!-- ===================== VEILLE TECHNOLOGIQUE ===================== -->
+    <div class="container page-content">
+      <section class="section" id="veille" aria-labelledby="titre-veille">
+        <h2 class="section__title" id="titre-veille"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Ma veille technologique</h2>
+        <p class="lead"><strong>Thème suivi :</strong> la cybersécurité des organisations — alertes de vulnérabilités, rançongiciels (ransomwares) et hameçonnage (phishing).</p>
+
+        <h3 class="subheading">Mon dernier article de veille</h3>
+        <article class="veille-article" aria-labelledby="titre-article">
+          <p class="veille-article__meta"><i class="fa-regular fa-calendar" aria-hidden="true"></i> Rédigé le <time datetime="2026-11-24">24 novembre 2026</time> · Vulnérabilités</p>
+          <h4 class="veille-article__title" id="titre-article">PHP2Shell : des failles critiques dans PHP, le langage de millions de sites web</h4>
+          <p class="veille-article__lead">Le 21 octobre 2026, l'équipe de PHP a publié en urgence des correctifs pour deux failles critiques, CVE-2026-109618 et CVE-2026-109619, surnommées « PHP2Shell » et notées 9,2 sur 10. Elles touchent la gestion de la mémoire du moteur PHP lui-même : tout site qui utilise une version vulnérable est exposé, quel que soit son code.</p>
+
+          <h5 class="veille-article__h">Quel est le risque ?</h5>
+          <p>Un attaquant, sans compte ni mot de passe, peut faire exécuter son propre code par le serveur et en prendre le contrôle. Des chercheurs l'ont démontré sur WordPress, Drupal et Joomla. Le CERT-FR a publié une alerte dès le 21 octobre.</p>
+
+          <h5 class="veille-article__h">Une exploitation très rapide</h5>
+          <p>Des tentatives d'attaque ont été repérées dès le 17 octobre, quatre jours avant l'annonce officielle. Le 26 octobre, l'agence américaine CISA a ajouté les deux failles à son catalogue des vulnérabilités activement exploitées. Début novembre, des millions de sites restaient encore vulnérables.</p>
+          <p>Le 19 novembre, PHP a corrigé sept autres failles critiques, dont « phpAfterShell » (CVE-2026-126714), liée aux sessions. À cette date, aucune attaque réelle n'avait été signalée pour celles-ci.</p>
+
+          <h5 class="veille-article__h">Comment se protéger ?</h5>
+          <ul class="veille-article__list">
+            <li>Mettre à jour PHP vers 8.2.36, 8.3.37, 8.4.28 ou 8.5.13, puis redémarrer PHP et le serveur web et vérifier la version active.</li>
+            <li>Migrer les versions qui ne sont plus maintenues (PHP 5 à 8.1) vers une branche supportée.</li>
+            <li>En attendant la mise à jour : désactiver le réglage <code>session.upload_progress.enabled</code> et isoler du réseau public les serveurs exposés.</li>
+          </ul>
+
+          <h5 class="veille-article__h">Ce que j'en retiens</h5>
+          <p>Même un langage utilisé partout peut cacher une faille critique, et les attaquants réagissent en quelques jours. Pour un futur administrateur systèmes et réseaux, cela montre qu'il faut connaître les versions installées sur ses serveurs, suivre les alertes du CERT-FR et appliquer les mises à jour rapidement. Détail marquant : l'une de ces failles a été découverte avec l'aide d'un modèle d'intelligence artificielle.</p>
+
+          <p class="veille-article__sources"><strong>Sources :</strong>
+            <a href="https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-014/" target="_blank" rel="noopener noreferrer">CERT-FR (alerte CERTFR-2026-ALE-014)</a> ·
+            <a href="https://www.lemondeinformatique.fr/actualites/lire-deux-failles-critiques-dans-php-les-entreprises-sous-pression-100866.html" target="_blank" rel="noopener noreferrer">Le Monde Informatique</a> ·
+            <a href="https://www.blogdumoderateur.com/failles-critiques-php-versions-mettre-a-jour-comment-proteger-serveurs/" target="_blank" rel="noopener noreferrer">Blog du Modérateur</a> ·
+            <a href="https://www.it-connect.fr/phpaftershell-cve-2026-126714-php-failles-critiques/" target="_blank" rel="noopener noreferrer">IT-Connect</a>
+          </p>
+        </article>
+
+        <h3 class="subheading">Mes sources</h3>
+        <div class="cards">
+          <article class="card source">
+            <span class="card__icon" aria-hidden="true"><i class="fa-solid fa-triangle-exclamation"></i></span>
+            <h4 class="card__title">CERT-FR (ANSSI) <span class="tag">Officiel</span></h4>
+            <p>Alertes et avis de sécurité officiels sur les nouvelles vulnérabilités.</p>
+            <a class="card__link" href="https://www.cert.ssi.gouv.fr/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> cert.ssi.gouv.fr</a>
+          </article>
+          <article class="card source">
+            <span class="card__icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></span>
+            <h4 class="card__title">Cybermalveillance.gouv.fr <span class="tag">Officiel</span></h4>
+            <p>Actualités des menaces et fiches réflexes pour se protéger.</p>
+            <a class="card__link" href="https://www.cybermalveillance.gouv.fr/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> cybermalveillance.gouv.fr</a>
+          </article>
+          <article class="card source">
+            <span class="card__icon" aria-hidden="true"><i class="fa-solid fa-screwdriver-wrench"></i></span>
+            <h4 class="card__title">IT-Connect <span class="tag">Tutoriels</span></h4>
+            <p>Tutoriels et actualités systèmes, réseaux et sécurité.</p>
+            <a class="card__link" href="https://www.it-connect.fr/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> it-connect.fr</a>
+          </article>
+          <article class="card source">
+            <span class="card__icon" aria-hidden="true"><i class="fa-solid fa-building-shield"></i></span>
+            <h4 class="card__title">LeMagIT <span class="tag">Presse</span></h4>
+            <p>Actualité de l'informatique d'entreprise et de la cybersécurité.</p>
+            <a class="card__link" href="https://www.lemagit.fr/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> lemagit.fr</a>
+          </article>
+          <article class="card source">
+            <span class="card__icon" aria-hidden="true"><i class="fa-solid fa-user-secret"></i></span>
+            <h4 class="card__title">ZATAZ <span class="tag">Presse</span></h4>
+            <p>Actualité de la cybercriminalité et des fuites de données.</p>
+            <a class="card__link" href="https://www.zataz.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> zataz.com</a>
+          </article>
+          <article class="card source">
+            <span class="card__icon" aria-hidden="true"><i class="fa-solid fa-globe"></i></span>
+            <h4 class="card__title">The Hacker News <span class="tag">Anglais</span></h4>
+            <p>Actualité internationale de la cybersécurité.</p>
+            <a class="card__link" href="https://thehackernews.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> thehackernews.com</a>
+          </article>
+        </div>
+
+        <h3 class="subheading">Ma méthode</h3>
+        <ol class="steps">
+          <li><i class="fa-solid fa-rss" aria-hidden="true"></i><span><strong>Collecter</strong> les articles avec un agrégateur de flux RSS (<a href="https://feedly.com/" target="_blank" rel="noopener noreferrer">Feedly</a>) et des <a href="https://www.google.com/alerts" target="_blank" rel="noopener noreferrer">alertes Google</a>.</span></li>
+          <li><i class="fa-solid fa-filter" aria-hidden="true"></i><span><strong>Trier</strong> en gardant les informations fiables, récentes et utiles.</span></li>
+          <li><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i><span><strong>Synthétiser</strong> l'essentiel dans une fiche de veille.</span></li>
+          <li><i class="fa-solid fa-share-nodes" aria-hidden="true"></i><span><strong>Partager</strong> mes synthèses avec ma classe.</span></li>
+          <li><i class="fa-solid fa-robot" aria-hidden="true"></i><span><strong>M'aider de l'IA</strong> : l'intelligence artificielle m'aide à corriger mes erreurs et surtout à les comprendre.</span></li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <a class="back-to-top" href="#haut" title="Retour en haut"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i><span>Retour en haut</span></a>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; 2026 Rayan Emerentienne · BTS SIO – ENC Bessières, Paris</p>
+      <ul class="social">
+        <li><a href="https://github.com/R2A-fr" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span class="sr-only">GitHub</span></a></li>
+        <li><a href="https://www.linkedin.com/in/rayan-emerentienne-31001b371" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i><span class="sr-only">LinkedIn</span></a></li>
+        <li><a href="mailto:rayanemerentienne251105@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span class="sr-only">E-mail</span></a></li>
+      </ul>
+      <p class="site-footer__tech">Site réalisé en HTML5 &amp; CSS3</p>
+    </div>
+  </footer>
+</body>
+</html>

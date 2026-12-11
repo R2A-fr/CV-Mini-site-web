@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <!-- Sécurité : politique de sécurité du contenu (CSP). Seules les ressources du site
+       sont autorisées ; aucun script ; le formulaire ne peut envoyer que vers mailto:. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; form-action mailto:; base-uri 'none'; upgrade-insecure-requests">
+  <!-- Aucune adresse de page transmise aux sites externes -->
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#070e1a">
+  <!-- Responsive : la page s'adapte à la largeur de l'écran (mobile, tablette, ordinateur) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CV interactif de Rayan Emerentienne, étudiant en BTS SIO option SISR : systèmes, réseaux et cybersécurité.">
+  <meta name="author" content="Rayan Emerentienne">
+  <title>Rayan Emerentienne – CV interactif | BTS SIO SISR</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- Icônes Font Awesome hébergées sur le site (plus de CDN tiers : RGPD + CSP stricte) -->
+  <link rel="stylesheet" href="fontawesome.min.css">
+  <!-- Feuille de style externe unique, commune aux 3 pages -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="haut">
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <!-- ===================== EN-TÊTE & IDENTITÉ ===================== -->
+  <header class="site-header">
+    <div class="container topbar">
+      <a class="brand" href="index.html">
+        <span class="brand__logo" aria-hidden="true">RE</span>
+        <span class="brand__name">Rayan Emerentienne</span>
+      </a>
+      <!-- Menu de navigation commun aux 3 pages -->
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="main-nav__list">
+          <li><a class="main-nav__link is-active" href="index.html" aria-current="page"><i class="fa-solid fa-id-card" aria-hidden="true"></i><span>Mon CV</span></a></li>
+          <li><a class="main-nav__link" href="projet.html"><i class="fa-solid fa-network-wired" aria-hidden="true"></i><span>Option &amp; projet</span></a></li>
+          <li><a class="main-nav__link" href="contact.html"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>Contact &amp; veille</span></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container hero">
+      <div class="hero__text">
+        <p class="kicker"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Étudiant BTS SIO – option SISR</p>
+        <h1 class="hero__name">Rayan Emerentienne</h1>
+        <p class="hero__role">Futur administrateur systèmes &amp; réseaux, orienté cybersécurité</p>
+
+        <!-- Accroche dynamique : effet « machine à écrire » 100 % CSS (@keyframes),
+             qui remplace l'ancienne balise obsolète <marquee> -->
+        <div class="terminal">
+          <div class="terminal__bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <p class="terminal__line"><span class="terminal__prompt">rayan@sio:~$</span> cat objectif.txt</p>
+          <p class="terminal__line terminal__line--output"><span class="typewriter">Stage en systèmes, réseaux &amp; cybersécurité</span></p>
+        </div>
+        <p class="hero__pitch">Titulaire d'un Certificat de Spécialité Cybersécurité, je recherche un stage pour mettre en pratique mes compétences en administration systèmes, réseaux et sécurité.</p>
+
+        <!-- Coordonnées illustrées par des icônes Font Awesome -->
+        <ul class="contact-list">
+          <li class="contact-list__wide"><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:rayanemerentienne251105@gmail.com">rayanemerentienne251105@gmail.com</a></li>
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="CV-Rayan-Emerentienne.pdf">Téléphone : dans mon CV</a></li>
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Paris 13<sup>e</sup> (75013)</span></li>
+          <li><i class="fa-brands fa-github" aria-hidden="true"></i><a href="https://github.com/R2A-fr" target="_blank" rel="noopener noreferrer">github.com/R2A-fr</a></li>
+          <li><i class="fa-brands fa-linkedin" aria-hidden="true"></i><a href="https://www.linkedin.com/in/rayan-emerentienne-31001b371" target="_blank" rel="noopener noreferrer">Mon profil LinkedIn</a></li>
+        </ul>
+
+        <p class="hero__actions">
+          <a class="btn btn--primary" href="contact.html"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Me proposer un stage</a>
+          <a class="btn btn--ghost" href="CV-Rayan-Emerentienne.pdf" download="CV-Rayan-Emerentienne.pdf" type="application/pdf"><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Télécharger mon CV</a>
+        </p>
+      </div>
+
+      <!-- Photo interactive : image mappée (<map> + <area>) avec 3 zones cliquables -->
+      <figure class="hero__photo">
+        <img class="avatar" src="photo-profil.png" width="240" height="250" usemap="#carte-avatar"
+             alt="Photo de Rayan Emerentienne devant la tour Eiffel, entourée de trois pastilles cliquables : e-mail, école ENC et passion cybersécurité">
+        <map name="carte-avatar">
+          <!-- Zone 1 : messagerie -->
+          <area shape="circle" coords="49,189,25" href="mailto:rayanemerentienne251105@gmail.com" alt="M'envoyer un e-mail">
+          <!-- Zone 2 : site de l'ENC -->
+          <area shape="circle" coords="120,218,25" href="https://www.enc-bessieres.org/" target="_blank" rel="noopener noreferrer" alt="Site de l'École Nationale de Commerce (ENC Bessières)">
+          <!-- Zone 3 : site lié à ma passion -->
+          <area shape="circle" coords="191,189,25" href="https://www.root-me.org/" target="_blank" rel="noopener noreferrer" alt="Root-Me, plateforme de challenges de cybersécurité">
+        </map>
+        <figcaption class="hero__caption">
+          Cliquez sur les pastilles :
+          <span><i class="fa-solid fa-envelope" aria-hidden="true"></i> e-mail</span>
+          <span><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> mon école</span>
+          <span><i class="fa-solid fa-flag" aria-hidden="true"></i> ma passion (CTF)</span>
+        </figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- Sommaire : ancres internes vers les rubriques du CV (défilement fluide en CSS) -->
+    <nav class="toc" aria-label="Sommaire du CV">
+      <div class="container">
+        <ul class="toc__list">
+          <li><a href="#cursus"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Cursus</a></li>
+          <li><a href="#competences"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Compétences</a></li>
+          <li><a href="#langues"><i class="fa-solid fa-language" aria-hidden="true"></i> Langues</a></li>
+          <li><a href="#experiences"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Expériences</a></li>
+          <li><a href="#projets"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Projets</a></li>
+          <li><a href="#interets"><i class="fa-solid fa-heart" aria-hidden="true"></i> Centres d'intérêt</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container cv-grid">
+
+      <!-- ===================== CURSUS SCOLAIRE ===================== -->
+      <section class="section" id="cursus" aria-labelledby="titre-cursus">
+        <h2 class="section__title" id="titre-cursus"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Cursus scolaire</h2>
+        <!-- Liste à puces stylisée : puces personnalisées en CSS (::before) -->
+        <ul class="timeline">
+          <li class="timeline__item">
+            <p class="timeline__date"><time datetime="2026">2026</time> – <time datetime="2027">2027</time> · en cours</p>
+            <h3 class="timeline__title">BTS SIO – Services Informatiques aux Organisations, option SISR (1<sup>re</sup> année)</h3>
+            <p class="timeline__place"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> École Nationale de Commerce (ENC Bessières) – Paris 17<sup>e</sup></p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date"><time datetime="2025">2025</time> – <time datetime="2026">2026</time></p>
+            <h3 class="timeline__title">Certificat de Spécialité – Cybersécurité des systèmes informatiques</h3>
+            <p class="timeline__place"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Lycée Léonard de Vinci – Bagneux</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date"><time datetime="2024">2024</time> – <time datetime="2025">2025</time></p>
+            <h3 class="timeline__title">Diplôme d'université PAREO – Passeport pour réussir et s'orienter</h3>
+            <p class="timeline__place"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Université Paris Cité – Paris 6<sup>e</sup></p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ===================== LANGUES ÉTRANGÈRES ===================== -->
+      <section class="section" id="langues" aria-labelledby="titre-langues">
+        <h2 class="section__title" id="titre-langues"><i class="fa-solid fa-language" aria-hidden="true"></i> Langues étrangères</h2>
+        <!-- Liste numérotée -->
+        <ol class="lang-list">
+          <li>
+            <span class="lang-list__name">Anglais</span> <span class="badge badge--level">B2</span>
+            <span class="lang-list__detail">Technique et académique</span>
+          </li>
+          <li>
+            <span class="lang-list__name">Arabe</span> <span class="badge badge--level">A1</span>
+            <span class="lang-list__detail">Notions</span>
+          </li>
+        </ol>
+        <p class="note">Niveaux exprimés selon le CECRL (Cadre européen commun de référence pour les langues).</p>
+      </section>
+
+      <!-- ===================== COMPÉTENCES IT ===================== -->
+      <section class="section section--wide" id="competences" aria-labelledby="titre-competences">
+        <h2 class="section__title" id="titre-competences"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Compétences IT</h2>
+        <!-- Tableau structuré (<thead>, <tbody>) : barres de progression + badges en CSS.
+             Le conteneur .table-wrapper (overflow-x: auto) évite tout débordement sur mobile. -->
+        <div class="table-wrapper">
+          <table class="skills">
+            <caption>Mes compétences techniques et mon niveau</caption>
+            <thead>
+              <tr>
+                <th scope="col">Domaine</th>
+                <th scope="col">Compétence</th>
+                <th scope="col">Niveau</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="rowgroup" rowspan="3"><i class="fa-solid fa-server" aria-hidden="true"></i> Systèmes</th>
+                <td>Windows 10/11 – installation et configuration de postes</td>
+                <td><span class="level"><span class="bar" aria-hidden="true"><span class="bar__fill bar__fill--80"></span></span><span class="badge badge--avance">Avancé</span></span></td>
+              </tr>
+              <tr>
+                <td>Windows Server – administration</td>
+                <td><span class="level"><span class="bar" aria-hidden="true"><span class="bar__fill bar__fill--60"></span></span><span class="badge badge--intermediaire">Intermédiaire</span></span></td>
+              </tr>
+              <tr>
+                <td>Virtualisation – VirtualBox</td>
+                <td><span class="level"><span class="bar" aria-hidden="true"><span class="bar__fill bar__fill--70"></span></span><span class="badge badge--intermediaire">Intermédiaire</span></span></td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr>
+                <th scope="rowgroup" rowspan="2"><i class="fa-solid fa-network-wired" aria-hidden="true"></i> Réseaux</th>
+                <td>Routeurs et commutateurs Cisco (Packet Tracer)</td>
+                <td><span class="level"><span class="bar" aria-hidden="true"><span class="bar__fill bar__fill--60"></span></span><span class="badge badge--intermediaire">Intermédiaire</span></span></td>
+              </tr>
+              <tr>
+                <td>Adressage IP et routage</td>
+                <td><span class="level"><span class="bar" aria-hidden="true"><span class="bar__fill bar__fill--70"></span></span><span class="badge badge--intermediaire">Intermédiaire</span></span></td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr>
+                <th scope="rowgroup" rowspan="2"><i class="fa-solid fa-user-shield" aria-hidden="true"></i> Cybersécurité</th>
+                <td>Pare-feu, VPN et segmentation réseau</td>
+                <td><span class="level"><span class="bar" aria-hidden="true"><span class="bar__fill bar__fill--50"></span></span><span class="badge badge--notions">Notions</span></span></td>
+              </tr>
+              <tr>
+                <td>Kali Linux</td>
+                <td><span class="level"><span class="bar" aria-hidden="true"><span class="bar__fill bar__fill--50"></span></span><span class="badge badge--notions">Notions</span></span></td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr>
+                <th scope="rowgroup" rowspan="2"><i class="fa-solid fa-code" aria-hidden="true"></i> Développement</th>
+                <td>Python – jeux et petites applications</td>
+                <td><span class="level"><span class="bar" aria-hidden="true"><span class="bar__fill bar__fill--60"></span></span><span class="badge badge--intermediaire">Intermédiaire</span></span></td>
+              </tr>
+              <tr>
+                <td>HTML5 / CSS3 – ce mini-site</td>
+                <td><span class="level"><span class="bar" aria-hidden="true"><span class="bar__fill bar__fill--50"></span></span><span class="badge badge--notions">Notions</span></span></td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr>
+                <th scope="rowgroup"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Bureautique</th>
+                <td>Word, Excel, PowerPoint</td>
+                <td><span class="level"><span class="bar" aria-hidden="true"><span class="bar__fill bar__fill--50"></span></span><span class="badge badge--notions">Notions</span></span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ===================== EXPÉRIENCES PRO ===================== -->
+      <section class="section section--wide" id="experiences" aria-labelledby="titre-experiences">
+        <h2 class="section__title" id="titre-experiences"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Expériences professionnelles</h2>
+        <!-- Grille de cartes (CSS Grid) : missions et dates -->
+        <div class="cards">
+          <article class="card">
+            <p class="card__date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> <time datetime="2026-01">Janv. 2026</time> – <time datetime="2026-05">mai 2026</time></p>
+            <h3 class="card__title">Technicien du son <span class="tag">Stage</span></h3>
+            <p class="card__org"><i class="fa-solid fa-building" aria-hidden="true"></i> Radio Paris Plurielle – Paris 19<sup>e</sup></p>
+            <ul class="card__list">
+              <li>Installation, configuration et maintenance des périphériques audio</li>
+              <li>Préparation et réalisation des prestations sonores (réglage des niveaux)</li>
+            </ul>
+          </article>
+          <article class="card">
+            <p class="card__date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> <time datetime="2025-09">Sept. 2025</time> – <time datetime="2025-11">nov. 2025</time></p>
+            <h3 class="card__title">Technicien en systèmes de sécurité</h3>
+            <p class="card__org"><i class="fa-solid fa-building" aria-hidden="true"></i> SNS Group – Val de Fontenay (94)</p>
+            <ul class="card__list">
+              <li>Installation, configuration et maintenance de systèmes de sécurité</li>
+              <li>Participation à la sécurisation des installations : réseaux, accès et équipements</li>
+            </ul>
+          </article>
+          <article class="card">
+            <p class="card__date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> <time datetime="2022-01">Janv. 2022</time> – <time datetime="2022-02">févr. 2022</time></p>
+            <h3 class="card__title">Graphiste</h3>
+            <p class="card__org"><i class="fa-solid fa-building" aria-hidden="true"></i> Imprimerie Noël – Kossuth – Paris 10<sup>e</sup></p>
+            <ul class="card__list">
+              <li>Conception de cartes de visite et d'affiches promotionnelles</li>
+              <li>Travail en équipe, respect des délais et des consignes techniques</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===================== PROJETS ENCADRÉS ===================== -->
+      <section class="section section--wide" id="projets" aria-labelledby="titre-projets">
+        <h2 class="section__title" id="titre-projets"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Projets académiques et personnels</h2>
+        <div class="cards">
+          <article class="card">
+            <span class="card__icon" aria-hidden="true"><i class="fa-solid fa-network-wired"></i></span>
+            <h3 class="card__title">Configuration réseau <span class="tag">Académique</span></h3>
+            <p class="card__org">Cisco Packet Tracer</p>
+            <p>Simulation et configuration de réseaux locaux (LAN) avec adressage IP et routage.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon" aria-hidden="true"><i class="fa-brands fa-python"></i></span>
+            <h3 class="card__title">Programmation Python <span class="tag">Personnel</span></h3>
+            <p class="card__org">Jeux et petites applications</p>
+            <p>Développement d'un jeu du Snake, d'un jeu d'échecs et d'une calculatrice.</p>
+            <a class="card__link" href="https://github.com/R2A-fr" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Voir mon GitHub</a>
+          </article>
+          <article class="card">
+            <span class="card__icon" aria-hidden="true"><i class="fa-solid fa-certificate"></i></span>
+            <h3 class="card__title">Introduction à la cybersécurité <span class="tag">Badge</span></h3>
+            <p class="card__org">Cisco Networking Academy</p>
+            <p>Formation en ligne validée par un badge numérique vérifié.</p>
+            <a class="card__link" href="https://www.credly.com/badges/62729d5f-5387-42ac-bedb-1875e1211657" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Vérifier mon badge sur Credly</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===================== CENTRES D'INTÉRÊT ===================== -->
+      <section class="section section--wide" id="interets" aria-labelledby="titre-interets">
+        <h2 class="section__title" id="titre-interets"><i class="fa-solid fa-heart" aria-hidden="true"></i> Centres d'intérêt</h2>
+        <!-- Liens externes : target="_blank" + rel="noopener noreferrer" (sécurité) -->
+        <ul class="interests">
+          <li>
+            <a class="interest" href="https://www.root-me.org/" target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-flag" aria-hidden="true"></i>
+              <span class="interest__title">Challenges de cybersécurité (CTF)</span>
+              <span class="interest__desc">Root-Me : challenges de hacking éthique</span>
+              <i class="fa-solid fa-arrow-up-right-from-square interest__ext" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a class="interest" href="https://lichess.org/" target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-chess-knight" aria-hidden="true"></i>
+              <span class="interest__title">Échecs</span>
+              <span class="interest__desc">Lichess : jouer et progresser en ligne</span>
+              <i class="fa-solid fa-arrow-up-right-from-square interest__ext" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a class="interest" href="https://www.helloasso.com/associations/li-llah" target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i>
+              <span class="interest__title">Volontariat</span>
+              <span class="interest__desc">J'aide ponctuellement l'association humanitaire Li'llah</span>
+              <i class="fa-solid fa-arrow-up-right-from-square interest__ext" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a class="interest" href="https://www.nationalgeographic.fr/thematique/sujet/sciences/biologie/biologie-marine" target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-fish" aria-hidden="true"></i>
+              <span class="interest__title">Biologie marine</span>
+              <span class="interest__desc">National Geographic : articles sur la vie marine</span>
+              <i class="fa-solid fa-arrow-up-right-from-square interest__ext" aria-hidden="true"></i>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Bouton « Retour en haut » (ancre #haut placée sur <body>) -->
+  <a class="back-to-top" href="#haut" title="Retour en haut"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i><span>Retour en haut</span></a>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; 2026 Rayan Emerentienne · BTS SIO – ENC Bessières, Paris</p>
+      <ul class="social">
+        <li><a href="https://github.com/R2A-fr" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span class="sr-only">GitHub</span></a></li>
+        <li><a href="https://www.linkedin.com/in/rayan-emerentienne-31001b371" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i><span class="sr-only">LinkedIn</span></a></li>
+        <li><a href="mailto:rayanemerentienne251105@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span class="sr-only">E-mail</span></a></li>
+      </ul>
+      <p class="site-footer__tech">Site réalisé en HTML5 &amp; CSS3</p>
+    </div>
+  </footer>
+</body>
+</html>

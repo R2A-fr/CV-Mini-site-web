@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <!-- Sécurité : politique de sécurité du contenu (CSP). Seules les ressources du site
+       sont autorisées ; aucun script ; le formulaire ne peut envoyer que vers mailto:. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; form-action mailto:; base-uri 'none'; upgrade-insecure-requests">
+  <!-- Aucune adresse de page transmise aux sites externes -->
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#070e1a">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Option SISR du BTS SIO et projet professionnel de Rayan Emerentienne : systèmes, réseaux et cybersécurité.">
+  <meta name="author" content="Rayan Emerentienne">
+  <title>Option SISR &amp; projet professionnel | Rayan Emerentienne</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- Icônes Font Awesome hébergées sur le site (plus de CDN tiers : RGPD + CSP stricte) -->
+  <link rel="stylesheet" href="fontawesome.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="haut">
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <!-- Bonus esthétique : bannière avec un dégradé CSS animé (@keyframes gradient-shift) -->
+  <header class="site-header site-header--animated">
+    <div class="container topbar">
+      <a class="brand" href="index.html">
+        <span class="brand__logo" aria-hidden="true">RE</span>
+        <span class="brand__name">Rayan Emerentienne</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="main-nav__list">
+          <li><a class="main-nav__link" href="index.html"><i class="fa-solid fa-id-card" aria-hidden="true"></i><span>Mon CV</span></a></li>
+          <li><a class="main-nav__link is-active" href="projet.html" aria-current="page"><i class="fa-solid fa-network-wired" aria-hidden="true"></i><span>Option &amp; projet</span></a></li>
+          <li><a class="main-nav__link" href="contact.html"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>Contact &amp; veille</span></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container page-banner">
+      <p class="kicker"><i class="fa-solid fa-route" aria-hidden="true"></i> Mon parcours</p>
+      <h1 class="page-banner__title">Mon option BTS SIO &amp; mon projet professionnel</h1>
+      <p class="page-banner__text">Pourquoi j'ai choisi l'option SISR, les métiers que je vise et la route pour y arriver.</p>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <div class="container page-content">
+
+      <!-- ===================== 1. CHOIX D'OPTION ===================== -->
+      <section class="section" id="option" aria-labelledby="titre-option">
+        <h2 class="section__title" id="titre-option"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> Mon choix d'option : SISR</h2>
+        <p class="lead">Le BTS SIO (Services Informatiques aux Organisations) propose deux options. J'ai choisi l'option <strong>SISR</strong>, tournée vers l'infrastructure, les réseaux et leur sécurité.</p>
+
+        <div class="options">
+          <article class="option option--choisie">
+            <span class="badge badge--avance option__badge"><i class="fa-solid fa-check" aria-hidden="true"></i> Mon choix</span>
+            <span class="option__icon" aria-hidden="true"><i class="fa-solid fa-network-wired"></i></span>
+            <h3 class="option__name">SISR</h3>
+            <p class="option__full">Solutions d'Infrastructure, Systèmes et Réseaux</p>
+            <p>Installer, configurer, administrer et sécuriser les réseaux, les serveurs et les postes de travail d'une organisation, et assurer la continuité de service.</p>
+            <p class="option__jobs"><strong>Métiers :</strong> technicien systèmes et réseaux, administrateur systèmes et réseaux, technicien support.</p>
+          </article>
+          <article class="option">
+            <span class="option__icon option__icon--muted" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
+            <h3 class="option__name">SLAM</h3>
+            <p class="option__full">Solutions Logicielles et Applications Métiers</p>
+            <p>Concevoir, développer et maintenir des applications (web, mobiles, logiciels métiers) et les bases de données associées.</p>
+            <p class="option__jobs"><strong>Métiers :</strong> développeur d'applications, développeur web, analyste programmeur.</p>
+          </article>
+        </div>
+
+        <h3 class="subheading">Pourquoi j'ai choisi SISR</h3>
+        <ul class="check-list">
+          <li><strong>Une suite logique à mon parcours.</strong> Mon Certificat de Spécialité Cybersécurité m'a donné mes premières bases en sécurité des systèmes et des réseaux (pare-feu, VPN, segmentation). L'option SISR me permet de les approfondir.</li>
+          <li><strong>Le goût du concret.</strong> Configurer des routeurs et des commutateurs Cisco sur Packet Tracer, administrer un serveur Windows ou monter une machine virtuelle : c'est ce qui me motive le plus.</li>
+          <li><strong>Une première expérience de terrain.</strong> Chez SNS Group, j'ai installé et maintenu des systèmes de sécurité et participé à la sécurisation des réseaux et des accès.</li>
+          <li><strong>Un vrai intérêt pour la cybersécurité.</strong> On ne protège bien que ce que l'on comprend. L'infrastructure (réseaux, serveurs, postes) est la base de tous les métiers de la cyber.</li>
+        </ul>
+      </section>
+
+      <!-- ===================== 2. PROJET PROFESSIONNEL ===================== -->
+      <section class="section" id="projet-pro" aria-labelledby="titre-projet">
+        <h2 class="section__title" id="titre-projet"><i class="fa-solid fa-route" aria-hidden="true"></i> Mon projet professionnel</h2>
+        <p class="lead">Mon projet n'est pas encore figé. Après le BTS SIO, je veux poursuivre mes études, puis me spécialiser en <strong>cybersécurité</strong> ou en <strong>intelligence artificielle</strong>.</p>
+
+        <ol class="roadmap">
+          <li class="roadmap__step">
+            <p class="roadmap__when">Court terme · 2026 – 2028</p>
+            <h3 class="roadmap__title">Obtenir mon BTS SIO</h3>
+            <p>Acquérir des compétences et de l'expérience en entreprise grâce aux stages.</p>
+          </li>
+          <li class="roadmap__step">
+            <p class="roadmap__when">Après le BTS · Bac+3</p>
+            <h3 class="roadmap__title">Licence pro, licence générale d'informatique ou prépa</h3>
+            <p>Trois pistes possibles pour approfondir l'informatique avant de me spécialiser.</p>
+          </li>
+          <li class="roadmap__step">
+            <p class="roadmap__when">Ensuite · Bac+5</p>
+            <h3 class="roadmap__title">Master cybersécurité ou ingénierie en intelligence artificielle</h3>
+            <p>Me spécialiser dans l'un de ces deux domaines, qui m'attirent autant l'un que l'autre.</p>
+          </li>
+        </ol>
+
+        <h3 class="subheading">Les domaines qui m'attirent</h3>
+        <ul class="pill-list">
+          <li><i class="fa-solid fa-user-shield" aria-hidden="true"></i> Cybersécurité (par exemple analyste SOC)</li>
+          <li><i class="fa-solid fa-brain" aria-hidden="true"></i> Intelligence artificielle (par exemple ingénieur IA)</li>
+        </ul>
+        <p class="note">Rien n'est encore arrêté : mes stages et mes études m'aideront à choisir ma voie.</p>
+      </section>
+
+      <!-- ===================== 3. INTÉGRATION MULTIMÉDIA ===================== -->
+      <section class="section" id="video" aria-labelledby="titre-video">
+        <h2 class="section__title" id="titre-video"><i class="fa-solid fa-circle-play" aria-hidden="true"></i> Vidéo : l'option SISR en 45 secondes</h2>
+        <!-- Balise <video> : fichier local, lisible même sans connexion internet -->
+        <video class="video" controls preload="metadata" width="1280" height="720" poster="poster-video.jpg">
+          <source src="presentation-sisr.mp4" type="video/mp4">
+          Votre navigateur ne lit pas la vidéo HTML5 : <a href="presentation-sisr.mp4">télécharger la vidéo</a>.
+        </video>
+        <p class="note">Vidéo muette (45 s) présentant le BTS SIO, l'option SISR et mon projet.</p>
+
+        <details class="transcript">
+          <summary>Lire le contenu de la vidéo en texte</summary>
+          <ol>
+            <li>L'option SISR du BTS SIO : Solutions d'Infrastructure, Systèmes et Réseaux.</li>
+            <li>Le BTS SIO en bref : 2 ans après le bac, 2 options (SISR et SLAM), des stages en entreprise.</li>
+            <li>En SISR, on apprend à installer et configurer postes et serveurs, administrer les réseaux, sécuriser le système d'information et assister les utilisateurs.</li>
+            <li>Pourquoi j'ai choisi SISR : mon Certificat de Spécialité Cybersécurité, mes projets Cisco Packet Tracer et mon expérience chez SNS Group.</li>
+            <li>Après le BTS, mes pistes : une licence professionnelle, une licence générale d'informatique ou une classe prépa.</li>
+            <li>Ensuite : un Master en cybersécurité ou une formation d'ingénieur en intelligence artificielle. Mon projet se précisera au fil de mes stages et de mes études.</li>
+            <li>Merci ! Contact : rayanemerentienne251105@gmail.com.</li>
+          </ol>
+        </details>
+
+        <p class="more-links">
+          <i class="fa-solid fa-book-open" aria-hidden="true"></i> Pour aller plus loin :
+          <a href="https://www.onisep.fr/les-metiers-animes/nouvelles-technologies/administrateur-administratrice-reseaux" target="_blank" rel="noopener noreferrer">vidéo Onisep « Administrateur / administratrice réseaux »</a>
+          et
+          <a href="https://www.onisep.fr/ressources/univers-metier/metiers/administrateur-administratrice-de-reseaux" target="_blank" rel="noopener noreferrer">fiche métier Onisep</a>.
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+  <a class="back-to-top" href="#haut" title="Retour en haut"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i><span>Retour en haut</span></a>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; 2026 Rayan Emerentienne · BTS SIO – ENC Bessières, Paris</p>
+      <ul class="social">
+        <li><a href="https://github.com/R2A-fr" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span class="sr-only">GitHub</span></a></li>
+        <li><a href="https://www.linkedin.com/in/rayan-emerentienne-31001b371" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i><span class="sr-only">LinkedIn</span></a></li>
+        <li><a href="mailto:rayanemerentienne251105@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span class="sr-only">E-mail</span></a></li>
+      </ul>
+      <p class="site-footer__tech">Site réalisé en HTML5 &amp; CSS3</p>
+    </div>
+  </footer>
+</body>
+</html>
